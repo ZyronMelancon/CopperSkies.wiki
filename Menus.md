@@ -8,6 +8,7 @@ Options - (Currently in development) Gives you availability to change volume.
 
 Exit - Leave the game and close the window.
 
+
 Pause Menu:
 
 Resume - Resume the game from where you left off.
